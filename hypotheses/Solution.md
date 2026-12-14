@@ -1,0 +1,4 @@
+- Offer walk-in and bookable painting sessions with ready-to-paint ceramics, glazing, and firing included.
+- Provide simple guidance, accessible designs, and all materials; no art experience required.
+- Offer a personalized option: scan or model a customer's object or design to produce a ceramic piece for painting.
+- Offer hosted birthday and group packages; aim to have standard pieces ready for pickup within two weeks.

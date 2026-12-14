@@ -1,0 +1,3 @@
+- Proprietary 3D scanning and modeling technology could let customers turn personal objects or designs into unique ceramics for painting.
+- If protected by exclusive rights or difficult-to-replicate know-how, the workflow could give the chain an offering competitors cannot readily copy or buy.
+- Test whether customers value personalization enough to pay for it, and whether the technology and rights are defensible against competing services.

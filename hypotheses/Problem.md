@@ -1,0 +1,3 @@
+- Families and friends struggle to find screen-free activities that work for mixed ages and skill levels.
+- Party organizers want a memorable activity without hosting or cleaning up at home.
+- Existing creative classes can feel intimidating, expensive, or tied to a fixed schedule.

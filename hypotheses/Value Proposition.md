@@ -1,0 +1,4 @@
+- A relaxed, screen-free outing where anyone can make a useful keepsake.
+- Turn a personal object or design into a one-of-a-kind ceramic keepsake to paint and share.
+- Simple all-inclusive pricing and staff support remove the anxiety of trying a creative activity.
+- Hosts get a memorable party without the setup and cleanup.

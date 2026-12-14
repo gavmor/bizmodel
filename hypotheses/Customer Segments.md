@@ -1,0 +1,4 @@
+- Families with children seeking a shared weekend or school-holiday activity.
+- Friends and couples looking for a casual, creative social outing.
+- Parents, schools, and employers organizing parties or group events.
+- Pilot focus: local families and birthday-party organizers; test other segments before expanding.

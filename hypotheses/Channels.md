@@ -1,0 +1,3 @@
+- Attract local visitors through maps and search, social content, and visible storefronts.
+- Partner with schools, parent groups, and nearby businesses for group bookings.
+- Convert through online booking; encourage repeat visits through email and referrals with permission.
