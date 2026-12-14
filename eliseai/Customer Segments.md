@@ -1,0 +1,3 @@
+- **Focus:** multifamily property management companies managing many apartment communities; operations and marketing leaders are potential buyers or champions, with owners influencing economics.
+- **Daily users:** leasing and onsite teams; prospective renters and residents interact with the service but are not the assumed buyer.
+- [Avenue5](https://eliseai.com/customer-stories/reinventing-leasing-at-avenue5-with-eliseai) is a documented multifamily customer. EliseAI also offers [healthcare products](https://eliseai.com/healthai), outside this canvas's focus.

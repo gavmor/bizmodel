@@ -1,0 +1,4 @@
+- Developer self-service: [Hugging Face weights](https://huggingface.co/collections/reflection/beam-10), [documentation and API](https://developers.reflection.ai/introduction), and Mirror CLI.
+- Partner distribution: cloud, inference and on-premises providers listed in the [Beam release](https://reflection.ai/blog/beam-is-available).
+- Enterprise and public-sector sales: [direct contact](https://reflection.ai/enterprise-solutions) and the [Accenture Federal partnership](https://reflection.ai/news/accenture-partner-to-accelerate-sovereign-open-weight-ai).
+- Open-source integrations, research publications and developer community can aid discovery; conversion to paying customers is unknown.

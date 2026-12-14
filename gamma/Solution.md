@@ -1,0 +1,3 @@
+- Use an AI agent to turn prompts, notes, or imported files into an editable first draft with text, layouts, and visuals. [Gamma Help](https://help.gamma.app/en/articles/18343586-what-is-gamma-and-how-do-i-get-started)
+- Let users refine content manually or with AI; apply themes and shared templates for consistent branding. [Gamma for Business](https://gamma.app/gamma-for-business)
+- Share via a live link or export to PowerPoint, Google Slides, or PDF; support documents and other visual formats as well as presentations. [Gamma](https://gamma.app/products/presentations)

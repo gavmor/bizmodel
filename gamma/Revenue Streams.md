@@ -1,0 +1,3 @@
+- **Subscriptions:** free creators may upgrade for more capacity, branding controls, premium models and analytics; Gamma lists [Plus, Pro and Ultra](https://gamma.app/pricing).
+- **Team expansion:** additional workspace members and business features could grow revenue per account; [business billing is per member](https://help.gamma.app/en/articles/11594955-what-options-does-gamma-offer-for-business).
+- **Usage:** paid credit top-ups may monetize heavier AI and API workloads; [API usage draws from the same credit balance](https://developers.gamma.app/get-started/access-and-pricing).

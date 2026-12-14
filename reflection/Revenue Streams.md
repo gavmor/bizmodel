@@ -1,0 +1,3 @@
+- **Current access:** Beam weights are released under Apache 2.0; Reflection's [hosted API is free to start](https://reflection.ai/blog/beam-is-available). Free weights are not themselves a licensing revenue stream.
+- **Possible monetization:** paid hosted inference and enterprise deployment, customization or support. Reflection offers an [API](https://developers.reflection.ai/api-overview) and [enterprise solutions](https://reflection.ai/enterprise-solutions), but public pricing, contract terms and realized revenue are not established here.
+- Partner-hosted usage may aid adoption; any revenue-sharing arrangements are unknown.

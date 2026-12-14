@@ -1,0 +1,3 @@
+- AI handles prospect conversations, follow-ups and tour scheduling across text, voice, email and web chat; leasing staff focus on higher-touch interactions.
+- The [housing platform](https://eliseai.com/platform-overview) also offers maintenance, delinquency and renewal workflows, plus a CRM.
+- [Avenue5's rollout](https://eliseai.com/customer-stories/reinventing-leasing-at-avenue5-with-eliseai) used AI for upper-funnel responses and tour scheduling across nearly 50,000 units.

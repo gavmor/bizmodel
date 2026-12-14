@@ -1,0 +1,4 @@
+- **Self-serve:** free creation could turn search and template discovery into signups; [Gamma offers free plans and templates](https://gamma.app/pricing).
+- **Sharing loop:** recipients of shared, Gamma-branded work may become creators; [paid plans can remove branding](https://gamma.app/pricing). Measure viewer-to-signup conversion rather than assume virality.
+- **Referrals:** free users can [earn credits by inviting friends](https://gamma.app/pricing); test whether referred users activate and stay.
+- **Workflow distribution:** [API, Zapier, Make and connectors](https://developers.gamma.app/get-started/access-and-pricing) may reach teams through existing tools.

@@ -1,0 +1,4 @@
+- **Variable:** model inference for text, image generation and slide review/repair; costs may rise with usage and model choice. Gamma describes its [inference workloads](https://research.gamma.app/2026/11/model-index).
+- **Infrastructure:** hosting, storage, rendering, bandwidth and external inference services likely scale with creation and sharing; Gamma describes its [image-serving partnership](https://www.baseten.co/resources/customers/how-gamma-makes-building-presentations-criminally-fun/).
+- **Operating:** product, engineering, support, security, sales and marketing may dominate fixed spending; payment processing and acquisition costs may scale with revenue or users.
+- **Risk:** free and heavy users could consume more than paid revenue covers; test contribution margin by cohort and usage tier.

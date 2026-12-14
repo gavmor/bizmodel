@@ -1,0 +1,3 @@
+- Multifamily leasing teams must respond to high volumes of inquiries quickly, follow up consistently and schedule tours across many properties.
+- Fragmented leasing and messaging tools add cost, training and operational complexity. [Avenue5 described both pressures](https://eliseai.com/customer-stories/reinventing-leasing-at-avenue5-with-eliseai) before adopting EliseAI.
+- **Alternative:** onsite teams and separate leasing, messaging and marketing tools; slower follow-up can leave prospective renters unattended.

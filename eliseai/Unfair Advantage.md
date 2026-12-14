@@ -1,0 +1,2 @@
+- **Potential learning advantage:** experience deploying across multifamily portfolios could improve handling of sector-specific workflows, if usable feedback produces measurable gains that rivals cannot readily match. Proprietary data rights and comparative performance are unknown.
+- Neither customer scale nor AI features alone proves a durable moat.

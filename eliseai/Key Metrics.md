@@ -1,0 +1,3 @@
+- **Customer outcomes to track:** lead-to-tour and lead-to-lease conversion, response time, occupancy, staff time saved and marketing cost per lease. Avenue5 reports using several of these in its [case study](https://eliseai.com/customer-stories/reinventing-leasing-at-avenue5-with-eliseai).
+- **Business hypotheses to track:** paying properties and units, recurring revenue retention, deployment time, gross margin and customer acquisition payback.
+- Monitor incorrect responses and human escalations alongside automation; speed alone does not establish service quality. These are proposed metrics, not EliseAI's disclosed internal results.

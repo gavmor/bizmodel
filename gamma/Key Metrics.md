@@ -1,0 +1,6 @@
+- **Activation:** share of new signups that create and share or export a first deck within 7 days.
+- **Retention:** share of activated creators producing or editing again in weeks 4 and 12, by signup cohort.
+- **Distribution:** shared-deck viewers who sign up and activate; referral-to-activation rate.
+- **Monetization:** free-to-paid conversion, paid churn, and net revenue retention by account cohort.
+- **Economics:** contribution margin per active creator and per paid account after inference, hosting, payment and support costs; acquisition payback by channel.
+- **Quality:** share of generations kept, shared or exported; latency and cost per successful output. Gamma [reports using comparable behavior and cost measures](https://research.gamma.app/2026/11/model-index).

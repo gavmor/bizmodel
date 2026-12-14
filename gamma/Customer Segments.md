@@ -1,0 +1,4 @@
+- Professionals and consultants creating pitches, proposals, and project updates without dedicated design support. [Gamma Help](https://help.gamma.app/en/articles/18343586-what-is-gamma-and-how-do-i-get-started)
+- Sales and marketing teams producing repeatable, on-brand decks and campaign materials; team leaders may buy shared plans. [Gamma for Business](https://gamma.app/gamma-for-business)
+- Educators and students creating lessons or class presentations; creators and small businesses making marketing content. [Gamma Help](https://help.gamma.app/en/articles/18343586-what-is-gamma-and-how-do-i-get-started)
+- Initial focus hypothesis: time-constrained professionals making frequent client-facing decks.

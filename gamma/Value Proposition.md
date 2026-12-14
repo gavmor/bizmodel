@@ -1,0 +1,3 @@
+- Go from an idea to an editable, visually polished presentation with less blank-page and design work. [Gamma](https://gamma.app/products/presentations)
+- Help non-designers communicate ideas without waiting for specialist design help.
+- Give teams a faster way to tailor and share materials while keeping a consistent look. [Gamma for Business](https://gamma.app/gamma-for-business)

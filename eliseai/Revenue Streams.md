@@ -1,0 +1,3 @@
+- **Subscription revenue:** [Avenue5](https://eliseai.com/customer-stories/reinventing-leasing-at-avenue5-with-eliseai) refers to EliseAI's subscription cost for its leasing deployment.
+- **Expansion hypothesis:** additional properties or housing products could increase customer revenue. Pricing basis, contract terms, product-level fees and revenue mix are not established by that case study.
+- The [platform](https://eliseai.com/platform-overview) offers leasing, maintenance, renewals and other products; availability does not itself establish how each is priced.
