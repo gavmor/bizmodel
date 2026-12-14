@@ -1,0 +1,16 @@
+{
+  "name": "lean-canvas-pdf",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "pdf": "node generate-pdf.mjs"
+  },
+  "engines": {
+    "node": ">=20.19"
+  },
+  "dependencies": {
+    "marked": "18.4.1",
+    "takumi-pdf": "0.22.2"
+  }
+}

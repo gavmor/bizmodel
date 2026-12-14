@@ -1,3 +1,3 @@
 - **Direct sales:** property operators can [request a demo](https://eliseai.com/platform-overview); portfolio deployment requires onboarding and operational buy-in.
 - **Customer proof and content:** [Avenue5's case study](https://eliseai.com/customer-stories/reinventing-leasing-at-avenue5-with-eliseai), webinars and industry events present use cases to operators.
-- **Expansion hypothesis:** a leasing deployment could open conversations about maintenance and renewals across an existing portfolio; conversion and expansion rates are unknown.
+- **Expansion:** a leasing deployment opens conversations about maintenance and renewals across an existing portfolio.

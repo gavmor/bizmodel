@@ -1,3 +1,3 @@
-- **Likely costs:** engineering and AI development, hosting and inference, voice/messaging infrastructure, security and compliance, integrations and ongoing product support.
+- **Operating costs:** engineering and AI development, hosting and inference, voice/messaging infrastructure, security and compliance, integrations and ongoing product support.
 - Sales, portfolio onboarding and customer success are likely substantial for enterprise deployments. [Avenue5](https://eliseai.com/customer-stories/reinventing-leasing-at-avenue5-with-eliseai) describes implementation across hundreds of properties.
 - Actual cost mix, unit costs and margins are not disclosed here.

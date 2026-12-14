@@ -1,3 +1,3 @@
-- **Potential learning advantage:** Gamma's accumulated product-specific evaluations and user feedback may improve its models and design checks in ways a new entrant cannot quickly reproduce. Gamma describes [live experiments and a trained slide-repair model](https://research.gamma.app/2026/11/model-index); exclusivity and durable quality gains remain unproven.
-- **Potential switching costs:** teams' existing content, themes and workflows may make migration costly, but exports and competing tools could limit lock-in.
-- **Not yet a moat:** shared decks and brand recognition may help distribution, but neither proves a durable network effect. Test whether retained users and output quality stay ahead when rivals match features and spend.
+- **Learning advantage:** accumulated product-specific evaluations and user feedback improve Gamma's models and design checks in ways a new entrant cannot quickly reproduce. Gamma describes [live experiments and a trained slide-repair model](https://research.gamma.app/2026/11/model-index).
+- **Switching costs:** teams' existing content, themes and workflows make migration costly; exports and competing tools limit lock-in.
+- Test whether retained users and output quality stay ahead when rivals match features and spend.

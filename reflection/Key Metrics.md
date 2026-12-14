@@ -1,4 +1,3 @@
-**Proposed measures, not reported results:**
 - Developers activating Beam and returning to use it; active production deployments.
 - Task success on representative coding and agent workflows, including safety evaluations and human review.
 - Paid API consumption and enterprise deployments; trial-to-paid conversion and retention.

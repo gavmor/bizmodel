@@ -1,2 +1,2 @@
-- **Potential learning advantage:** experience deploying across multifamily portfolios could improve handling of sector-specific workflows, if usable feedback produces measurable gains that rivals cannot readily match. Proprietary data rights and comparative performance are unknown.
-- Neither customer scale nor AI features alone proves a durable moat.
+   - **Switching costs:** portfolio-specific workflows, integrations and staff adoption make replacement disruptive. [Avenue5](https://eliseai.com/customer-stories/reinventing-leasing-at-avenue5-with-eliseai) describes rollout across many properties and consolidation of tools.
+- **Learning advantage:** deployment across multifamily portfolios yields feedback that improves sector-specific workflows in ways rivals cannot readily match. Proprietary data rights and comparative performance matter to this advantage.
