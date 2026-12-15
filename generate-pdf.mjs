@@ -7,10 +7,10 @@ import { PdfRenderer } from 'takumi-pdf';
 const root = dirname(fileURLToPath(import.meta.url));
 const output = join(root, 'dist');
 const canvases = [
-  ['hypotheses', 'Ceramics'],
-  ['gamma', 'Gamma'],
-  ['eliseai', 'EliseAI'],
-  ['reflection', 'Reflection'],
+  ['ceramics', 'Ceramics', 'hypotheses'],
+  ['gamma', 'Gamma', 'gamma'],
+  ['eliseai', 'EliseAI', 'eliseai'],
+  ['reflection', 'Reflection', 'reflection'],
 ];
 const sections = [
   'Problem', 'Solution', 'Value Proposition', 'Unfair Advantage',
@@ -63,9 +63,9 @@ function card(name, content, width, height = null) {
 const renderer = new PdfRenderer();
 await mkdir(output, { recursive: true });
 try {
-  for (const [directory, title] of canvases) {
+  for (const [directory, title, filename] of canvases) {
     const notes = Object.fromEntries(await Promise.all(sections.map(async name => {
-      const markdown = await readFile(join(root, directory, `${name}.md`), 'utf8');
+      const markdown = await readFile(join(root, 'case-studies', directory, `${name}.md`), 'utf8');
       return [name, marked.parse(markdown)];
     })));
     const heights = {};
@@ -113,8 +113,8 @@ try {
       tagged: false,
       metadata: { title: `${title} — Lean Canvas`, creator: 'Lean Canvas PDF export', creationDate: '2000-01-01' },
     });
-    await writeFile(join(output, `${directory}.pdf`), pdf);
-    console.log(`${directory}.pdf`);
+    await writeFile(join(output, `${filename}.pdf`), pdf);
+    console.log(`${filename}.pdf`);
   }
 } finally {
   renderer.free();

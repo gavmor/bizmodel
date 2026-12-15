@@ -18,7 +18,7 @@
                 "state": {
                   "type": "markdown",
                   "state": {
-                    "file": "hypotheses/Problem.md",
+                    "file": "case-studies/ceramics/Problem.md",
                     "mode": "source",
                     "source": false
                   }
@@ -34,7 +34,7 @@
                     "state": {
                       "type": "markdown",
                       "state": {
-                        "file": "hypotheses/Solution.md",
+                        "file": "case-studies/ceramics/Solution.md",
                         "mode": "source",
                         "source": false
                       }
@@ -46,7 +46,7 @@
                     "state": {
                       "type": "markdown",
                       "state": {
-                        "file": "hypotheses/Key Metrics.md",
+                        "file": "case-studies/ceramics/Key Metrics.md",
                         "mode": "source",
                         "source": false
                       }
@@ -61,7 +61,7 @@
                 "state": {
                   "type": "markdown",
                   "state": {
-                    "file": "hypotheses/Value Proposition.md",
+                    "file": "case-studies/ceramics/Value Proposition.md",
                     "mode": "source",
                     "source": false
                   }
@@ -77,7 +77,7 @@
                     "state": {
                       "type": "markdown",
                       "state": {
-                        "file": "hypotheses/Unfair Advantage.md",
+                        "file": "case-studies/ceramics/Unfair Advantage.md",
                         "mode": "source",
                         "source": false
                       }
@@ -89,7 +89,7 @@
                     "state": {
                       "type": "markdown",
                       "state": {
-                        "file": "hypotheses/Channels.md",
+                        "file": "case-studies/ceramics/Channels.md",
                         "mode": "source",
                         "source": false
                       }
@@ -104,7 +104,7 @@
                 "state": {
                   "type": "markdown",
                   "state": {
-                    "file": "hypotheses/Customer Segments.md",
+                    "file": "case-studies/ceramics/Customer Segments.md",
                     "mode": "source",
                     "source": false
                   }
@@ -124,7 +124,7 @@
                 "state": {
                   "type": "markdown",
                   "state": {
-                    "file": "hypotheses/Cost Structure.md",
+                    "file": "case-studies/ceramics/Cost Structure.md",
                     "mode": "source",
                     "source": false
                   }
@@ -136,7 +136,7 @@
                 "state": {
                   "type": "markdown",
                   "state": {
-                    "file": "hypotheses/Revenue Streams.md",
+                    "file": "case-studies/ceramics/Revenue Streams.md",
                     "mode": "source",
                     "source": false
                   }
@@ -203,7 +203,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "hypotheses/Value Proposition.md",
+                "file": "case-studies/ceramics/Value Proposition.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -220,7 +220,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "hypotheses/Value Proposition.md",
+                "file": "case-studies/ceramics/Value Proposition.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -246,15 +246,15 @@
   },
   "active": "10c7cb4553ec2aa9",
   "lastOpenFiles": [
-    "hypotheses/Revenue Streams.md",
-    "hypotheses/Channels.md",
-    "hypotheses/Value Proposition.md",
-    "hypotheses/Solution.md",
+    "case-studies/ceramics/Revenue Streams.md",
+    "case-studies/ceramics/Channels.md",
+    "case-studies/ceramics/Value Proposition.md",
+    "case-studies/ceramics/Solution.md",
     "personas/Mark.md",
-    "hypotheses/Cost Structure.md",
-    "hypotheses/Unfair Advantage.md",
-    "hypotheses/Key Metrics.md",
-    "hypotheses/Customer Segments.md",
-    "hypotheses/Problem.md"
+    "case-studies/ceramics/Cost Structure.md",
+    "case-studies/ceramics/Unfair Advantage.md",
+    "case-studies/ceramics/Key Metrics.md",
+    "case-studies/ceramics/Customer Segments.md",
+    "case-studies/ceramics/Problem.md"
   ]
 }

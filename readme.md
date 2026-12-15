@@ -9,7 +9,7 @@ This repository is a template for a combination [Business Model Canvas](https://
 The canvas is a set of hypotheses, not a collection of validated facts. Evidence may invalidate a hypothesis, prompting the team to replace it with a new one. Use Git commits to record what changed, when, and why, including the evidence that prompted the change.
 
 # Printable Canvases
-Generate one landscape PDF per canvas from the Markdown notes with Node.js 24.16.0:
+Each example's Markdown notes live in `case-studies/`. Generate one landscape PDF per canvas with Node.js 24.16.0:
 
 ```sh
 npm ci
@@ -23,5 +23,5 @@ GitHub Actions generates the PDFs on pushes and pull requests, checks that a sec
 # How to Use This Repository
 1. This repository is intended to be opened as an [Obsidian](https://obsidian.md) Vault, with customer personas and components of the Business Model Canvas stored as individual Markdown files for Obsidian to edit.
 2. This vault uses Obsidian Workspaces to arrange the various components into 
-	1. the canvas view, like so: ![readme-canvas-layout.png](https://github.com/gavmor/bizmodel/blob/main/readme-canvas-layout.png?raw=true)
-	2. the "[Celebrity Squares](https://en.wikipedia.org/wiki/Celebrity_Squares)" view, like so: ![readme-personas-layout.png](https://github.com/gavmor/bizmodel/blob/main/readme-personas-layout.png?raw=true)
+	1. the canvas view, like so: ![Lean Canvas workspace with the ceramics case study](readme-canvas-layout.png)
+	2. the "[Celebrity Squares](https://en.wikipedia.org/wiki/Celebrity_Squares)" view, like so: ![Celebrity Squares persona workspace](readme-personas-layout.png)

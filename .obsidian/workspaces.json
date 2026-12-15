@@ -20,7 +20,7 @@
                     "state": {
                       "type": "markdown",
                       "state": {
-                        "file": "hypotheses/Problem.md",
+                        "file": "case-studies/ceramics/Problem.md",
                         "mode": "source",
                         "source": false
                       }
@@ -36,7 +36,7 @@
                         "state": {
                           "type": "markdown",
                           "state": {
-                            "file": "hypotheses/Solution.md",
+                            "file": "case-studies/ceramics/Solution.md",
                             "mode": "source",
                             "source": false
                           }
@@ -48,7 +48,7 @@
                         "state": {
                           "type": "markdown",
                           "state": {
-                            "file": "hypotheses/Key Metrics.md",
+                            "file": "case-studies/ceramics/Key Metrics.md",
                             "mode": "source",
                             "source": false
                           }
@@ -63,7 +63,7 @@
                     "state": {
                       "type": "markdown",
                       "state": {
-                        "file": "hypotheses/Value Proposition.md",
+                        "file": "case-studies/ceramics/Value Proposition.md",
                         "mode": "source",
                         "source": false
                       }
@@ -79,7 +79,7 @@
                         "state": {
                           "type": "markdown",
                           "state": {
-                            "file": "hypotheses/Unfair Advantage.md",
+                            "file": "case-studies/ceramics/Unfair Advantage.md",
                             "mode": "source",
                             "source": false
                           }
@@ -91,7 +91,7 @@
                         "state": {
                           "type": "markdown",
                           "state": {
-                            "file": "hypotheses/Channels.md",
+                            "file": "case-studies/ceramics/Channels.md",
                             "mode": "source",
                             "source": false
                           }
@@ -106,7 +106,7 @@
                     "state": {
                       "type": "markdown",
                       "state": {
-                        "file": "hypotheses/Customer Segments.md",
+                        "file": "case-studies/ceramics/Customer Segments.md",
                         "mode": "source",
                         "source": false
                       }
@@ -126,7 +126,7 @@
                     "state": {
                       "type": "markdown",
                       "state": {
-                        "file": "hypotheses/Cost Structure.md",
+                        "file": "case-studies/ceramics/Cost Structure.md",
                         "mode": "source",
                         "source": false
                       }
@@ -138,7 +138,7 @@
                     "state": {
                       "type": "markdown",
                       "state": {
-                        "file": "hypotheses/Revenue Streams.md",
+                        "file": "case-studies/ceramics/Revenue Streams.md",
                         "mode": "source",
                         "source": false
                       }
@@ -205,7 +205,7 @@
                 "state": {
                   "type": "backlink",
                   "state": {
-                    "file": "hypotheses/Solution.md",
+                    "file": "case-studies/ceramics/Problem.md",
                     "collapseAll": false,
                     "extraContext": false,
                     "sortOrder": "alphabetical",
@@ -222,7 +222,7 @@
                 "state": {
                   "type": "outgoing-link",
                   "state": {
-                    "file": "hypotheses/Solution.md",
+                    "file": "case-studies/ceramics/Problem.md",
                     "linksCollapsed": false,
                     "unlinkedCollapsed": true
                   }
@@ -263,7 +263,7 @@
                 "state": {
                   "type": "markdown",
                   "state": {
-                    "file": "hypotheses/Problem.md",
+                    "file": "case-studies/ceramics/Problem.md",
                     "mode": "source",
                     "source": false
                   }
@@ -275,7 +275,7 @@
                 "state": {
                   "type": "markdown",
                   "state": {
-                    "file": "hypotheses/Solution.md",
+                    "file": "case-studies/ceramics/Solution.md",
                     "mode": "source",
                     "source": false
                   }
@@ -287,7 +287,7 @@
                 "state": {
                   "type": "markdown",
                   "state": {
-                    "file": "hypotheses/Value Proposition.md",
+                    "file": "case-studies/ceramics/Value Proposition.md",
                     "mode": "source",
                     "source": false
                   }
@@ -299,7 +299,7 @@
                 "state": {
                   "type": "markdown",
                   "state": {
-                    "file": "hypotheses/Key Metrics.md",
+                    "file": "case-studies/ceramics/Key Metrics.md",
                     "mode": "source",
                     "source": false
                   }
@@ -363,7 +363,7 @@
                 "state": {
                   "type": "backlink",
                   "state": {
-                    "file": "hypotheses/Value Proposition.md",
+                    "file": "case-studies/ceramics/Problem.md",
                     "collapseAll": false,
                     "extraContext": false,
                     "sortOrder": "alphabetical",
@@ -380,7 +380,7 @@
                 "state": {
                   "type": "outgoing-link",
                   "state": {
-                    "file": "hypotheses/Value Proposition.md",
+                    "file": "case-studies/ceramics/Problem.md",
                     "linksCollapsed": false,
                     "unlinkedCollapsed": true
                   }
@@ -417,7 +417,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "hypotheses/Customer Segments.md",
+                "file": "case-studies/ceramics/Customer Segments.md",
                 "mode": "source",
                 "source": false
               }
@@ -429,7 +429,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "hypotheses/Channels.md",
+                "file": "case-studies/ceramics/Channels.md",
                 "mode": "source",
                 "source": false
               }
@@ -490,7 +490,7 @@
                 "state": {
                   "type": "backlink",
                   "state": {
-                    "file": "hypotheses/Customer Segments.md",
+                    "file": "case-studies/ceramics/Customer Segments.md",
                     "collapseAll": false,
                     "extraContext": false,
                     "sortOrder": "alphabetical",
@@ -507,7 +507,7 @@
                 "state": {
                   "type": "outgoing-link",
                   "state": {
-                    "file": "hypotheses/Customer Segments.md",
+                    "file": "case-studies/ceramics/Customer Segments.md",
                     "linksCollapsed": false,
                     "unlinkedCollapsed": true
                   }
@@ -544,7 +544,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "hypotheses/Problem.md",
+                "file": "case-studies/ceramics/Problem.md",
                 "mode": "source",
                 "source": false
               }
@@ -556,7 +556,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "hypotheses/Revenue Streams.md",
+                "file": "case-studies/ceramics/Revenue Streams.md",
                 "mode": "source",
                 "source": false
               }
@@ -568,7 +568,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "hypotheses/Cost Structure.md",
+                "file": "case-studies/ceramics/Cost Structure.md",
                 "mode": "source",
                 "source": false
               }
@@ -629,7 +629,7 @@
                 "state": {
                   "type": "backlink",
                   "state": {
-                    "file": "hypotheses/Cost Structure.md",
+                    "file": "case-studies/ceramics/Problem.md",
                     "collapseAll": false,
                     "extraContext": false,
                     "sortOrder": "alphabetical",
@@ -646,7 +646,7 @@
                 "state": {
                   "type": "outgoing-link",
                   "state": {
-                    "file": "hypotheses/Cost Structure.md",
+                    "file": "case-studies/ceramics/Problem.md",
                     "linksCollapsed": false,
                     "unlinkedCollapsed": true
                   }
@@ -998,7 +998,7 @@
                         "state": {
                           "type": "markdown",
                           "state": {
-                            "file": "gamma/Problem.md",
+                            "file": "case-studies/gamma/Problem.md",
                             "mode": "source",
                             "source": false
                           },
@@ -1022,7 +1022,7 @@
                             "state": {
                               "type": "markdown",
                               "state": {
-                                "file": "gamma/Solution.md",
+                                "file": "case-studies/gamma/Solution.md",
                                 "mode": "source",
                                 "source": false
                               },
@@ -1042,7 +1042,7 @@
                             "state": {
                               "type": "markdown",
                               "state": {
-                                "file": "gamma/Key Metrics.md",
+                                "file": "case-studies/gamma/Key Metrics.md",
                                 "mode": "source",
                                 "source": false
                               },
@@ -1065,7 +1065,7 @@
                         "state": {
                           "type": "markdown",
                           "state": {
-                            "file": "gamma/Value Proposition.md",
+                            "file": "case-studies/gamma/Value Proposition.md",
                             "mode": "source",
                             "source": false
                           },
@@ -1089,7 +1089,7 @@
                             "state": {
                               "type": "markdown",
                               "state": {
-                                "file": "gamma/Unfair Advantage.md",
+                                "file": "case-studies/gamma/Unfair Advantage.md",
                                 "mode": "source",
                                 "source": false
                               },
@@ -1109,7 +1109,7 @@
                             "state": {
                               "type": "markdown",
                               "state": {
-                                "file": "gamma/Channels.md",
+                                "file": "case-studies/gamma/Channels.md",
                                 "mode": "source",
                                 "source": false
                               },
@@ -1132,7 +1132,7 @@
                         "state": {
                           "type": "markdown",
                           "state": {
-                            "file": "gamma/Customer Segments.md",
+                            "file": "case-studies/gamma/Customer Segments.md",
                             "mode": "source",
                             "source": false
                           },
@@ -1160,7 +1160,7 @@
                         "state": {
                           "type": "markdown",
                           "state": {
-                            "file": "gamma/Cost Structure.md",
+                            "file": "case-studies/gamma/Cost Structure.md",
                             "mode": "source",
                             "source": false
                           },
@@ -1180,7 +1180,7 @@
                         "state": {
                           "type": "markdown",
                           "state": {
-                            "file": "gamma/Revenue Streams.md",
+                            "file": "case-studies/gamma/Revenue Streams.md",
                             "mode": "source",
                             "source": false
                           },
@@ -1260,7 +1260,7 @@
                 "state": {
                   "type": "backlink",
                   "state": {
-                    "file": "gamma/Unfair Advantage.md",
+                    "file": "case-studies/gamma/Unfair Advantage.md",
                     "collapseAll": false,
                     "extraContext": false,
                     "sortOrder": "alphabetical",
@@ -1279,7 +1279,7 @@
                 "state": {
                   "type": "outgoing-link",
                   "state": {
-                    "file": "gamma/Unfair Advantage.md",
+                    "file": "case-studies/gamma/Unfair Advantage.md",
                     "linksCollapsed": false,
                     "unlinkedCollapsed": true
                   },
@@ -1348,7 +1348,7 @@
                         "state": {
                           "type": "markdown",
                           "state": {
-                            "file": "eliseai/Problem.md",
+                            "file": "case-studies/eliseai/Problem.md",
                             "mode": "source",
                             "source": false
                           },
@@ -1372,7 +1372,7 @@
                             "state": {
                               "type": "markdown",
                               "state": {
-                                "file": "eliseai/Solution.md",
+                                "file": "case-studies/eliseai/Solution.md",
                                 "mode": "source",
                                 "source": false
                               },
@@ -1392,7 +1392,7 @@
                             "state": {
                               "type": "markdown",
                               "state": {
-                                "file": "eliseai/Key Metrics.md",
+                                "file": "case-studies/eliseai/Key Metrics.md",
                                 "mode": "source",
                                 "source": false
                               },
@@ -1415,7 +1415,7 @@
                         "state": {
                           "type": "markdown",
                           "state": {
-                            "file": "eliseai/Value Proposition.md",
+                            "file": "case-studies/eliseai/Value Proposition.md",
                             "mode": "source",
                             "source": false
                           },
@@ -1439,7 +1439,7 @@
                             "state": {
                               "type": "markdown",
                               "state": {
-                                "file": "eliseai/Unfair Advantage.md",
+                                "file": "case-studies/eliseai/Unfair Advantage.md",
                                 "mode": "source",
                                 "source": false
                               },
@@ -1459,7 +1459,7 @@
                             "state": {
                               "type": "markdown",
                               "state": {
-                                "file": "eliseai/Channels.md",
+                                "file": "case-studies/eliseai/Channels.md",
                                 "mode": "source",
                                 "source": false
                               },
@@ -1482,7 +1482,7 @@
                         "state": {
                           "type": "markdown",
                           "state": {
-                            "file": "eliseai/Customer Segments.md",
+                            "file": "case-studies/eliseai/Customer Segments.md",
                             "mode": "source",
                             "source": false
                           },
@@ -1510,7 +1510,7 @@
                         "state": {
                           "type": "markdown",
                           "state": {
-                            "file": "eliseai/Cost Structure.md",
+                            "file": "case-studies/eliseai/Cost Structure.md",
                             "mode": "source",
                             "source": false
                           },
@@ -1530,7 +1530,7 @@
                         "state": {
                           "type": "markdown",
                           "state": {
-                            "file": "eliseai/Revenue Streams.md",
+                            "file": "case-studies/eliseai/Revenue Streams.md",
                             "mode": "source",
                             "source": false
                           },
@@ -1610,7 +1610,7 @@
                 "state": {
                   "type": "backlink",
                   "state": {
-                    "file": "gamma/Unfair Advantage.md",
+                    "file": "case-studies/gamma/Unfair Advantage.md",
                     "collapseAll": false,
                     "extraContext": false,
                     "sortOrder": "alphabetical",
@@ -1629,7 +1629,7 @@
                 "state": {
                   "type": "outgoing-link",
                   "state": {
-                    "file": "gamma/Unfair Advantage.md",
+                    "file": "case-studies/gamma/Unfair Advantage.md",
                     "linksCollapsed": false,
                     "unlinkedCollapsed": true
                   },
@@ -1698,7 +1698,7 @@
                         "state": {
                           "type": "markdown",
                           "state": {
-                            "file": "reflection/Problem.md",
+                            "file": "case-studies/reflection/Problem.md",
                             "mode": "source",
                             "source": false
                           },
@@ -1722,7 +1722,7 @@
                             "state": {
                               "type": "markdown",
                               "state": {
-                                "file": "reflection/Solution.md",
+                                "file": "case-studies/reflection/Solution.md",
                                 "mode": "source",
                                 "source": false
                               },
@@ -1742,7 +1742,7 @@
                             "state": {
                               "type": "markdown",
                               "state": {
-                                "file": "reflection/Key Metrics.md",
+                                "file": "case-studies/reflection/Key Metrics.md",
                                 "mode": "source",
                                 "source": false
                               },
@@ -1765,7 +1765,7 @@
                         "state": {
                           "type": "markdown",
                           "state": {
-                            "file": "reflection/Value Proposition.md",
+                            "file": "case-studies/reflection/Value Proposition.md",
                             "mode": "source",
                             "source": false
                           },
@@ -1789,7 +1789,7 @@
                             "state": {
                               "type": "markdown",
                               "state": {
-                                "file": "reflection/Unfair Advantage.md",
+                                "file": "case-studies/reflection/Unfair Advantage.md",
                                 "mode": "source",
                                 "source": false
                               },
@@ -1809,7 +1809,7 @@
                             "state": {
                               "type": "markdown",
                               "state": {
-                                "file": "reflection/Channels.md",
+                                "file": "case-studies/reflection/Channels.md",
                                 "mode": "source",
                                 "source": false
                               },
@@ -1832,7 +1832,7 @@
                         "state": {
                           "type": "markdown",
                           "state": {
-                            "file": "reflection/Customer Segments.md",
+                            "file": "case-studies/reflection/Customer Segments.md",
                             "mode": "source",
                             "source": false
                           },
@@ -1860,7 +1860,7 @@
                         "state": {
                           "type": "markdown",
                           "state": {
-                            "file": "reflection/Cost Structure.md",
+                            "file": "case-studies/reflection/Cost Structure.md",
                             "mode": "source",
                             "source": false
                           },
@@ -1880,7 +1880,7 @@
                         "state": {
                           "type": "markdown",
                           "state": {
-                            "file": "reflection/Revenue Streams.md",
+                            "file": "case-studies/reflection/Revenue Streams.md",
                             "mode": "source",
                             "source": false
                           },
@@ -1960,7 +1960,7 @@
                 "state": {
                   "type": "backlink",
                   "state": {
-                    "file": "gamma/Unfair Advantage.md",
+                    "file": "case-studies/gamma/Unfair Advantage.md",
                     "collapseAll": false,
                     "extraContext": false,
                     "sortOrder": "alphabetical",
@@ -1979,7 +1979,7 @@
                 "state": {
                   "type": "outgoing-link",
                   "state": {
-                    "file": "gamma/Unfair Advantage.md",
+                    "file": "case-studies/gamma/Unfair Advantage.md",
                     "linksCollapsed": false,
                     "unlinkedCollapsed": true
                   },
